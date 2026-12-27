@@ -84,9 +84,6 @@ http://127.0.0.1:5000
 
 ![TeamPulse Dashboard](screenshots/dashboard.png)
 
-### Dark Mode
-
-![TeamPulse Dark Mode](screenshots/darkmode.png)
 
 ## Future Improvements
 
