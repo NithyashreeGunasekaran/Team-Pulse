@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TeamPulse | Better Together</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="background-decoration">
+    <span class="blob blob-one"></span>
+    <span class="blob blob-two"></span>
+    <span class="blob blob-three"></span>
+</div>
+
+<div class="dashboard">
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-icon">✦</div>
+
+            <div>
+                <h2>team<span>pulse.</span></h2>
+                <small>BETTER TOGETHER</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home" class="active">Dashboard</a>
+            <a href="#team">Our Team</a>
+        </nav>
+
+        <div class="nav-right">
+
+            <div class="live-badge">
+                <span></span>
+                LIVE
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-button"
+                    aria-label="Change theme">
+                🌙
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main id="home">
+
+        <!-- WELCOME SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    ✦ YOUR TEAM. ALWAYS IN SYNC.
+                </div>
+
+                <h1>
+                    Great things happen
+                    <br>
+                    <span>when we work together.</span>
+                </h1>
+
+                <p>
+                    Know who's around, stay connected,
+                    and make teamwork a little more colourful.
+                </p>
+
+                <a href="#team" class="explore-button">
+                    Meet your team <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-art">
+
+                <span class="floating-star star-one">✦</span>
+                <span class="floating-star star-two">✧</span>
+                <span class="floating-star star-three">✦</span>
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="team-bubble bubble-one">👩🏻‍💻</div>
+                <div class="team-bubble bubble-two">👨🏽‍💻</div>
+                <div class="team-bubble bubble-three">👩🏽‍🎨</div>
+                <div class="team-bubble bubble-four">👨🏻‍🚀</div>
+
+                <div class="art-center">
+                    <span>♡</span>
+                    <strong>Better<br>together.</strong>
+                </div>
+
+                <div class="floating-tag tag-one">
+                    🟢 In sync
+                </div>
+
+                <div class="floating-tag tag-two">
+                    ✨ Good vibes
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION HEADING -->
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">01 / THE BIG PICTURE</span>
+                <h2>Team at a glance<span>.</span></h2>
+                <p>Small updates. Better connections.</p>
+            </div>
+
+            <div class="date-card">
+                <span>◷</span>
+                <div>
+                    <small>TODAY IS</small>
+                    <strong id="currentDate">Loading...</strong>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+            <article class="stat-card purple">
+
+                <div class="stat-top">
+                    <div class="stat-icon">👥</div>
+                    <span>↗</span>
+                </div>
+
+                <div class="stat-number" id="totalCount">0</div>
+
+                <h3>Total members</h3>
+                <p>Your entire workspace</p>
+
+                <div class="stat-decoration"></div>
+
+            </article>
+
+
+            <article class="stat-card green">
+
+                <div class="stat-top">
+                    <div class="stat-icon">✦</div>
+                    <span>↗</span>
+                </div>
+
+                <div class="stat-number" id="availableCount">0</div>
+
+                <h3>Available now</h3>
+                <p>Ready to collaborate</p>
+
+                <div class="stat-decoration"></div>
+
+            </article>
+
+
+            <article class="stat-card peach">
+
+                <div class="stat-top">
+                    <div class="stat-icon">☕</div>
+                    <span>↘</span>
+                </div>
+
+                <div class="stat-number" id="awayCount">0</div>
+
+                <h3>Currently away</h3>
+                <p>Taking a little break</p>
+
+                <div class="stat-decoration"></div>
+
+            </article>
+
+
+            <article class="stat-card blue">
+
+                <div class="stat-top">
+                    <div class="stat-icon">◎</div>
+                    <span>↗</span>
+                </div>
+
+                <div class="stat-number" id="rateCount">0%</div>
+
+                <h3>Availability rate</h3>
+                <p>Live team activity</p>
+
+                <div class="stat-decoration"></div>
+
+            </article>
+
+        </section>
+
+
+        <!-- TEAM OVERVIEW -->
+
+        <section class="overview-grid">
+
+            <div class="overview-card">
+
+                <div class="overview-heading">
+                    <div>
+                        <span class="eyebrow">THE ENERGY CHECK</span>
+                        <h3>How's the team?</h3>
+                    </div>
+                    <span class="overview-icon">✧</span>
+                </div>
+
+                <div class="overview-content">
+
+                    <div class="progress-ring" id="progressRing">
+
+                        <div class="ring-inner">
+                            <strong id="ringPercentage">0%</strong>
+                            <small>AVAILABLE</small>
+                        </div>
+
+                    </div>
+
+                    <div class="legend">
+
+                        <div>
+                            <span class="legend-dot online-dot"></span>
+                            Available
+                            <strong id="legendAvailable">0</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-dot offline-dot"></span>
+                            Away
+                            <strong id="legendAway">0</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="quote-card">
+
+                <div class="quote-top">
+                    <span>✳</span>
+                    <small>A LITTLE REMINDER</small>
+                </div>
+
+                <h3>
+                    Alone we can do so little,
+                    <br>
+                    <span>together we can do so much.</span>
+                </h3>
+
+                <p>Good things grow together. ♡</p>
+
+                <div class="quote-decoration">✦</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TEAM DIRECTORY -->
+
+        <section id="team" class="team-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">02 / THE GOOD PEOPLE</span>
+                    <h2>Meet the team<span>.</span></h2>
+                    <p>Different minds. One amazing team.</p>
+                </div>
+
+                <button id="refreshButton" class="refresh-button">
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+
+            <div class="toolbar">
+
+                <div class="search-box">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Find your teammate..."
+                    >
+
+                </div>
+
+                <div class="filters">
+
+                    <button class="filter active"
+                            data-filter="all">
+                        All members
+                    </button>
+
+                    <button class="filter"
+                            data-filter="available">
+                        <span class="filter-dot green-dot"></span>
+                        Available
+                    </button>
+
+                    <button class="filter"
+                            data-filter="away">
+                        <span class="filter-dot grey-dot"></span>
+                        Away
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMPLOYEE CARDS -->
+
+            <div id="memberGrid" class="member-grid">
+
+                <div class="loading-state">
+                    <div class="loader"></div>
+                    <p>Bringing your team together...</p>
+                </div>
+
+            </div>
+
+
+            <div id="emptyState" class="empty-state hidden">
+                <div>🔍</div>
+                <h3>No teammates found!</h3>
+                <p>Try another name or change your filter.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            team<span>pulse.</span> ✦
+        </div>
+
+        <p>
+            Made for better teamwork and brighter days.
+        </p>
+
+        <small>BETTER TOGETHER · TEAM AVAILABILITY</small>
+
+    </footer>
+
+</div>
+
+
+<!-- NOTIFICATION -->
+
+<div id="toast" class="toast">
+
+    <div id="toastIcon" class="toast-icon">✓</div>
+
+    <div>
+        <strong id="toastTitle">Success!</strong>
+        <p id="toastMessage"></p>
+    </div>
+
+    <button id="closeToast" aria-label="Close notification">
+        ×
+    </button>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
