@@ -1,4 +1,7 @@
 # TeamPulse — Team Availability Tracker
+## 🚀 Live Demo
+
+[Click here to view TeamPulse](https://team-pulse-fdga.onrender.com)
 
 A colourful, modern and responsive full-stack web application to track team member availability in real time.
 
